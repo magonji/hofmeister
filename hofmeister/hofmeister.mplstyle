@@ -1,0 +1,63 @@
+# Hofmeister style — plain matplotlib stylesheet.
+#
+# This is the subset of the style that a .mplstyle file can express. It does
+# NOT register the Hofmeister colormaps ('hofmeister') and cannot hunt down Myriad on
+# disk, so `import hofmeister as hf; hf.use()` is still the complete option.
+#
+#   import hofmeister, matplotlib.pyplot as plt
+#   hofmeister.install_mplstyle()      # once
+#   plt.style.use("hofmeister")
+
+font.family:        sans-serif
+font.sans-serif:    Myriad Pro, Myriad, Source Sans 3, Source Sans Pro, Avenir Next, Avenir, Open Sans, Lato, PT Sans, Helvetica Neue, Arial, DejaVu Sans
+font.size:          11
+font.weight:        bold
+axes.labelsize:     11
+axes.titlesize:     11.55
+xtick.labelsize:    9.9
+ytick.labelsize:    9.9
+legend.fontsize:    9.9
+
+figure.facecolor:   white
+axes.facecolor:     white
+savefig.facecolor:  white
+figure.dpi:         200
+savefig.dpi:        200
+savefig.bbox:       tight
+
+# the box: four spines, top and right as mirror axes (no ticks, no labels)
+axes.spines.top:    True
+axes.spines.right:  True
+axes.spines.left:   True
+axes.spines.bottom: True
+axes.edgecolor:     1A1A1A
+axes.linewidth:     1.5
+axes.grid:          False
+
+axes.labelweight:   bold
+axes.labelcolor:    1A1A1A
+axes.titleweight:   normal
+axes.titlecolor:    1A1A1A
+text.color:         1A1A1A
+
+xtick.color:        1A1A1A
+ytick.color:        1A1A1A
+xtick.direction:    out
+ytick.direction:    out
+xtick.top:          False
+ytick.right:        False
+xtick.major.size:   4
+ytick.major.size:   4
+xtick.minor.size:   2
+ytick.minor.size:   2
+xtick.major.width:  1.5
+ytick.major.width:  1.5
+
+lines.linewidth:    1.6
+lines.markersize:   7
+lines.markeredgecolor: 1A1A1A
+lines.markeredgewidth: 1.0
+scatter.edgecolors: 1A1A1A
+legend.frameon:     False
+
+axes.prop_cycle:    cycler('color', ['0085A1', 'B31000', '41A100', 'EA7C00', '0044B3', 'B3007A', '5F8160'])
